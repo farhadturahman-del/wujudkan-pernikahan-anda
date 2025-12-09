@@ -5,12 +5,12 @@ import { FirebaseOptions, initializeApp, getApp, getApps } from 'firebase/app';
 
 // Your web app's Firebase configuration
 const firebaseConfig: FirebaseOptions = {
-  apiKey: "API_KEY",
-  authDomain: "PROJECT_ID.firebaseapp.com",
-  projectId: "PROJECT_ID",
-  storageBucket: "PROJECT_ID.appspot.com",
-  messagingSenderId: "SENDER_ID",
-  appId: "APP_ID",
+  projectId: "studio-4797998001-520ac",
+  appId: "1:760014985424:web:1679c2e2c279bf10c066d5",
+  apiKey: "AIzaSyCFq8xP3hMrk8aXyskHvlNC_dX13PVbGI4",
+  authDomain: "studio-4797998001-520ac.firebaseapp.com",
+  messagingSenderId: "760014985424",
+  storageBucket: "studio-4797998001-520ac.appspot.com"
 };
 
 function initializeFirebaseApp() {
