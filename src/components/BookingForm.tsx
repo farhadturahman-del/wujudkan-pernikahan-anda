@@ -1,3 +1,4 @@
+
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -8,6 +9,9 @@ import { id } from "date-fns/locale";
 import { CalendarIcon, Check, Gem, Scissors, Users, PartyPopper } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
+import { addDoc, collection, serverTimestamp } from "firebase/firestore";
+import { useFirestore } from "@/firebase";
+
 
 import { Button } from "@/components/ui/button";
 import {
@@ -55,6 +59,7 @@ export function BookingForm() {
   });
   const [selectedAttire, setSelectedAttire] = useState<string[]>([]);
   const [selectedStylist, setSelectedStylist] = useState<string | null>(null);
+  const firestore = useFirestore();
 
   function handleAttireSelect(attireId: string) {
     const newSelection = selectedAttire.includes(attireId)
@@ -69,12 +74,37 @@ export function BookingForm() {
     form.setValue("selectedStylist", stylistId, { shouldValidate: true });
   }
 
-  function onSubmit(data: BookingFormValues) {
-    toast({
-      title: "Permintaan Pemesanan Terkirim!",
-      description: "Kami telah menerima permintaan Anda dan akan segera menghubungi Anda.",
-    });
-    console.log(data);
+  async function onSubmit(data: BookingFormValues) {
+    if (!firestore) {
+      toast({
+        variant: "destructive",
+        title: "Error",
+        description: "Firestore tidak terinisialisasi",
+      });
+      return;
+    }
+    try {
+      const bookingData = {
+        ...data,
+        weddingDate: format(data.weddingDate, "yyyy-MM-dd"),
+        createdAt: serverTimestamp(),
+      };
+      await addDoc(collection(firestore, "bookings"), bookingData);
+      toast({
+        title: "Permintaan Pemesanan Terkirim!",
+        description: "Kami telah menerima permintaan Anda dan akan segera menghubungi Anda.",
+      });
+      form.reset();
+      setSelectedAttire([]);
+      setSelectedStylist(null);
+    } catch (error) {
+      console.error("Error adding document: ", error);
+      toast({
+        variant: "destructive",
+        title: "Uh oh! Terjadi kesalahan.",
+        description: "Tidak dapat mengirimkan pemesanan. Silakan coba lagi.",
+      });
+    }
   }
 
   const SectionWrapper = ({ children, className, id }: { children: React.ReactNode; className?: string, id?: string }) => (

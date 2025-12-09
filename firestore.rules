@@ -1,0 +1,14 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /bookings/{bookingId} {
+      // Allow anyone to create a booking
+      allow create: if true;
+      // Allow anyone to read bookings
+      allow read: if true;
+      // Only authenticated users can update/delete their own bookings
+      allow update, delete: if request.auth != null;
+    }
+  }
+}

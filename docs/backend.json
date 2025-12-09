@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "booking": {
+      "title": "Booking",
+      "description": "Represents a single booking submission.",
+      "type": "object",
+      "properties": {
+        "brideName": {
+          "type": "string",
+          "description": "The name of the bride."
+        },
+        "groomName": {
+          "type": "string",
+          "description": "The name of the groom."
+        },
+        "weddingDate": {
+          "type": "string",
+          "format": "date",
+          "description": "The date of the wedding."
+        },
+        "selectedAttire": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "A list of selected attire IDs."
+        },
+        "selectedStylist": {
+          "type": "string",
+          "description": "The ID of the selected stylist."
+        },
+        "createdAt": {
+            "type": "string",
+            "format": "date-time",
+            "description": "The timestamp when the booking was created."
+        }
+      },
+      "required": ["brideName", "groomName", "weddingDate", "selectedAttire", "selectedStylist", "createdAt"]
+    }
+  },
+  "auth": {
+    "providers": ["anonymous"]
+  },
+  "firestore": {
+    "/bookings/{bookingId}": {
+      "schema": {
+        "$ref": "#/entities/booking"
+      },
+      "description": "Stores all the booking information."
+    }
+  }
+}
