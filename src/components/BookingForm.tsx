@@ -4,6 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import * as z from "zod";
 import { format } from "date-fns";
+import { id } from "date-fns/locale";
 import { CalendarIcon, Check, Gem, Scissors, Users } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
@@ -29,11 +30,11 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import type { Attire, Stylist } from "@/lib/types";
 
 const bookingFormSchema = z.object({
-  brideName: z.string().min(2, { message: "Bride's name must be at least 2 characters." }),
-  groomName: z.string().min(2, { message: "Groom's name must be at least 2 characters." }),
-  weddingDate: z.date({ required_error: "A wedding date is required." }),
-  selectedAttire: z.array(z.string()).min(1, { message: "Please select at least one attire." }),
-  selectedStylist: z.string().min(1, { message: "Please select a stylist." }),
+  brideName: z.string().min(2, { message: "Nama pengantin wanita harus minimal 2 karakter." }),
+  groomName: z.string().min(2, { message: "Nama pengantin pria harus minimal 2 karakter." }),
+  weddingDate: z.date({ required_error: "Tanggal pernikahan harus diisi." }),
+  selectedAttire: z.array(z.string()).min(1, { message: "Silakan pilih setidaknya satu pakaian." }),
+  selectedStylist: z.string().min(1, { message: "Silakan pilih seorang penata rias." }),
 });
 
 type BookingFormValues = z.infer<typeof bookingFormSchema>;
@@ -70,8 +71,8 @@ export function BookingForm() {
 
   function onSubmit(data: BookingFormValues) {
     toast({
-      title: "Booking Request Sent!",
-      description: "We've received your request and will contact you shortly.",
+      title: "Permintaan Pemesanan Terkirim!",
+      description: "Kami telah menerima permintaan Anda dan akan segera menghubungi Anda.",
     });
     console.log(data);
   }
@@ -92,16 +93,16 @@ export function BookingForm() {
       <form onSubmit={form.handleSubmit(onSubmit)} className="container mx-auto px-4">
         
         <SectionWrapper>
-          <SectionTitle icon={<Users className="w-10 h-10 text-primary" />}>1. The Happy Couple</SectionTitle>
+          <SectionTitle icon={<Users className="w-10 h-10 text-primary" />}>1. Pasangan Bahagia</SectionTitle>
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <FormField
               control={form.control}
               name="brideName"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Bride's Name</FormLabel>
+                  <FormLabel>Nama Mempelai Wanita</FormLabel>
                   <FormControl>
-                    <Input placeholder="e.g. Anisa" {...field} />
+                    <Input placeholder="cth. Anisa" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -112,9 +113,9 @@ export function BookingForm() {
               name="groomName"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Groom's Name</FormLabel>
+                  <FormLabel>Nama Mempelai Pria</FormLabel>
                   <FormControl>
-                    <Input placeholder="e.g. Budi" {...field} />
+                    <Input placeholder="cth. Budi" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -124,14 +125,14 @@ export function BookingForm() {
         </SectionWrapper>
 
         <SectionWrapper>
-          <SectionTitle icon={<CalendarIcon className="w-10 h-10 text-primary" />}>2. Wedding Date</SectionTitle>
+          <SectionTitle icon={<CalendarIcon className="w-10 h-10 text-primary" />}>2. Tanggal Pernikahan</SectionTitle>
           <div className="max-w-xs mx-auto">
             <FormField
               control={form.control}
               name="weddingDate"
               render={({ field }) => (
                 <FormItem className="flex flex-col">
-                  <FormLabel>Akad Nikah Date</FormLabel>
+                  <FormLabel>Tanggal Akad Nikah</FormLabel>
                   <Popover>
                     <PopoverTrigger asChild>
                       <FormControl>
@@ -143,9 +144,9 @@ export function BookingForm() {
                           )}
                         >
                           {field.value ? (
-                            format(field.value, "PPP")
+                            format(field.value, "PPP", { locale: id })
                           ) : (
-                            <span>Pick a date</span>
+                            <span>Pilih tanggal</span>
                           )}
                           <CalendarIcon className="ml-auto h-4 w-4 opacity-50" />
                         </Button>
@@ -158,6 +159,7 @@ export function BookingForm() {
                         onSelect={field.onChange}
                         disabled={(date) => date < new Date() || date < new Date("1900-01-01")}
                         initialFocus
+                        locale={id}
                       />
                     </PopoverContent>
                   </Popover>
@@ -169,7 +171,7 @@ export function BookingForm() {
         </SectionWrapper>
 
         <SectionWrapper>
-          <SectionTitle icon={<Gem className="w-10 h-10 text-primary" />}>3. Choose Your Attire</SectionTitle>
+          <SectionTitle icon={<Gem className="w-10 h-10 text-primary" />}>3. Pilih Pakaian Anda</SectionTitle>
           <FormField
               control={form.control}
               name="selectedAttire"
@@ -211,10 +213,10 @@ export function BookingForm() {
                   </div>
                   <CardHeader>
                     <CardTitle className="font-headline text-xl">{attire.name}</CardTitle>
-                    <p className="text-muted-foreground pt-1">{attire.type} Attire</p>
+                    <p className="text-muted-foreground pt-1">Pakaian {attire.type}</p>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-lg font-semibold">${attire.price.toLocaleString()}/day</p>
+                    <p className="text-lg font-semibold">Rp{attire.price.toLocaleString('id-ID')}/hari</p>
                   </CardContent>
                 </Card>
               );
@@ -223,7 +225,7 @@ export function BookingForm() {
         </SectionWrapper>
 
         <SectionWrapper>
-          <SectionTitle icon={<Scissors className="w-10 h-10 text-primary" />}>4. Select a Stylist</SectionTitle>
+          <SectionTitle icon={<Scissors className="w-10 h-10 text-primary" />}>4. Pilih Penata Rias</SectionTitle>
            <FormField
               control={form.control}
               name="selectedStylist"
@@ -277,10 +279,10 @@ export function BookingForm() {
 
         <SectionWrapper className="text-center">
             <Button type="submit" size="lg" className="font-headline text-lg tracking-wider">
-              Submit Booking Request
+              Kirim Permintaan Pemesanan
             </Button>
             <FormDescription className="mt-4">
-              A member of our team will contact you to confirm details and payment.
+              Anggota tim kami akan menghubungi Anda untuk mengonfirmasi detail dan pembayaran.
             </FormDescription>
         </SectionWrapper>
       </form>

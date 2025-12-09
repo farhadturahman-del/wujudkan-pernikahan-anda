@@ -1,7 +1,7 @@
 export type Attire = {
   id: string;
   name: string;
-  type: 'Bride' | 'Groom' | 'Traditional';
+  type: 'Mempelai Wanita' | 'Mempelai Pria' | 'Tradisional';
   price: number;
   imageId: string;
 };

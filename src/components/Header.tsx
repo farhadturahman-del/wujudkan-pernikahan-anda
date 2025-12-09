@@ -7,7 +7,7 @@ export function Header() {
         <div className="flex items-center gap-3">
           <Heart className="text-primary w-8 h-8" />
           <h1 className="text-3xl font-headline font-bold text-gray-800">
-            Wedding Bliss Planner
+            Perencana Pernikahan Impian
           </h1>
         </div>
       </div>

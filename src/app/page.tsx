@@ -22,10 +22,10 @@ function Hero() {
       <div className="absolute inset-0 bg-black/50" />
       <div className="relative z-10 p-4 animate-in fade-in-0 duration-1000">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-bold drop-shadow-lg">
-          Your Dream Wedding, Realized
+          Pernikahan Impian Anda, Terwujud
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto drop-shadow-md">
-          Find the perfect attire and makeup artist for your special day. Start planning below.
+          Temukan pakaian dan penata rias yang sempurna untuk hari istimewa Anda. Mulai rencanakan di bawah ini.
         </p>
       </div>
     </div>

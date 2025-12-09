@@ -3,44 +3,44 @@ import type { Attire, Stylist } from '@/lib/types';
 export const attireData: Attire[] = [
   {
     id: 'attire-1',
-    name: 'The Classic Elegance Gown',
-    type: 'Bride',
-    price: 1500,
+    name: 'Gaun Klasik Elegan',
+    type: 'Mempelai Wanita',
+    price: 22500000,
     imageId: 'attire-1'
   },
   {
     id: 'attire-2',
-    name: 'The Modern Mermaid',
-    type: 'Bride',
-    price: 1800,
+    name: 'Gaun Putri Duyung Modern',
+    type: 'Mempelai Wanita',
+    price: 27000000,
     imageId: 'attire-2'
   },
   {
     id: 'attire-3',
-    name: 'The Fairytale Princess',
-    type: 'Bride',
-    price: 1650,
+    name: 'Gaun Putri Dongeng',
+    type: 'Mempelai Wanita',
+    price: 24750000,
     imageId: 'attire-3'
   },
   {
     id: 'attire-4',
-    name: 'The Bohemian Dream',
-    type: 'Bride',
-    price: 1300,
+    name: 'Gaun Impian Bohemian',
+    type: 'Mempelai Wanita',
+    price: 19500000,
     imageId: 'attire-4'
   },
   {
     id: 'attire-5',
-    name: 'Javanese Royal Kebaya',
-    type: 'Traditional',
-    price: 2000,
+    name: 'Kebaya Royal Jawa',
+    type: 'Tradisional',
+    price: 30000000,
     imageId: 'attire-5'
   },
   {
     id: 'attire-6',
-    name: 'The Dapper Groom Tuxedo',
-    type: 'Groom',
-    price: 800,
+    name: 'Tuksedo Gagah Mempelai Pria',
+    type: 'Mempelai Pria',
+    price: 12000000,
     imageId: 'attire-6'
   }
 ];
@@ -49,19 +49,19 @@ export const stylistData: Stylist[] = [
   {
     id: 'stylist-1',
     name: 'Andini',
-    specialty: 'Modern & Minimalist Makeup',
+    specialty: 'Rias Wajah Modern & Minimalis',
     imageId: 'stylist-1'
   },
   {
     id: 'stylist-2',
     name: 'Budi',
-    specialty: 'Traditional Attire & Styling',
+    specialty: 'Pakaian & Gaya Tradisional',
     imageId: 'stylist-2'
   },
   {
     id: 'stylist-3',
     name: 'Citra',
-    specialty: 'Glamour & Bold Looks',
+    specialty: 'Tampilan Glamor & Berani',
     imageId: 'stylist-3'
   }
 ];
