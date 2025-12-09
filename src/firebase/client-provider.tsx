@@ -1,7 +1,7 @@
 'use client';
 import { ReactNode, useEffect, useState } from 'react';
 import { FirebaseProvider } from './provider';
-import { Auth, getAuth, onAuthStateChanged, signInAnonymously } from 'firebase/auth';
+import { Auth, getAuth } from 'firebase/auth';
 import { app } from './config';
 
 export function FirebaseClientProvider({ children }: { children: ReactNode }) {
@@ -10,16 +10,6 @@ export function FirebaseClientProvider({ children }: { children: ReactNode }) {
     useEffect(() => {
         const authInstance = getAuth(app);
         setAuth(authInstance);
-
-        const unsubscribe = onAuthStateChanged(authInstance, (user) => {
-            if (!user) {
-                signInAnonymously(authInstance).catch((error) => {
-                    console.error("Anonymous sign-in failed", error);
-                });
-            }
-        });
-        
-        return () => unsubscribe();
     }, []);
 
     if (!auth) {
