@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "attire-1",
+      "description": "Elegant white ball gown with intricate lace details.",
+      "imageUrl": "https://images.unsplash.com/photo-1600287792237-3f66db635a73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2VkZGluZyUyMGRyZXNzfGVufDB8fHx8MTc2NTIzNTEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding dress"
+    },
+    {
+      "id": "attire-2",
+      "description": "Modern mermaid-style dress with a sleek silhouette.",
+      "imageUrl": "https://images.unsplash.com/photo-1689091243226-8516e29c8815?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmlkYWwlMjBnb3dufGVufDB8fHx8MTc2NTI2NjgxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bridal gown"
+    },
+    {
+      "id": "attire-3",
+      "description": "Classic A-line dress with a sweetheart neckline.",
+      "imageUrl": "https://images.unsplash.com/photo-1677107851983-bd2a1fa47e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWRkaW5nJTIwYXR0aXJlfGVufDB8fHx8MTc2NTI2NjgxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding attire"
+    },
+    {
+      "id": "attire-4",
+      "description": "Bohemian-style dress with floral embroidery.",
+      "imageUrl": "https://images.unsplash.com/photo-1655408322484-f7f908074e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxib2hlbWlhbiUyMGRyZXNzfGVufDB8fHx8MTc2NTIxNTMzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bohemian dress"
+    },
+    {
+      "id": "attire-5",
+      "description": "Traditional Javanese Kebaya with gold embroidery.",
+      "imageUrl": "https://images.unsplash.com/photo-1675387928930-32d59e16923f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cmFkaXRpb25hbCUyMGRyZXNzfGVufDB8fHx8MTc2NTE4MzYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "traditional dress"
+    },
+    {
+      "id": "attire-6",
+      "description": "Elegant groom's tuxedo in black.",
+      "imageUrl": "https://images.unsplash.com/photo-1745270019379-ddd8da719f55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncm9vbSUyMHR1eGVkb3xlbnwwfHx8fDE3NjUyNjY4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "groom tuxedo"
+    },
+    {
+      "id": "stylist-1",
+      "description": "Portrait of stylist Andini.",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTIzMzE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "stylist-2",
+      "description": "Portrait of stylist Budi.",
+      "imageUrl": "https://images.unsplash.com/photo-1594672830234-ba4cfe1202dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY1MTg1ODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "stylist-3",
+      "description": "Portrait of stylist Citra.",
+      "imageUrl": "https://images.unsplash.com/photo-1562337404-3044c84ac061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxlfGVufDB8fHx8MTc2NTE3MTMyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smile"
+    }
+  ]
 }
