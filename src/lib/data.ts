@@ -63,6 +63,13 @@ export const attireData: Attire[] = [
     type: 'Mempelai Pria',
     price: 12000000,
     imageId: 'attire-6'
+  },
+  {
+    id: 'attire-10',
+    name: 'Jas Klasik Biru Navy',
+    type: 'Mempelai Pria',
+    price: 13500000,
+    imageId: 'attire-10'
   }
 ];
 
