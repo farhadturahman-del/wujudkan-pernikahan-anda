@@ -77,8 +77,8 @@ export function BookingForm() {
     console.log(data);
   }
 
-  const SectionWrapper = ({ children, className }: { children: React.ReactNode; className?: string }) => (
-    <div className={cn("py-12 md:py-16 animate-in fade-in-0 duration-1000", className)}>{children}</div>
+  const SectionWrapper = ({ children, className, id }: { children: React.ReactNode; className?: string, id?: string }) => (
+    <section id={id} className={cn("py-12 md:py-16 animate-in fade-in-0 duration-1000", className)}>{children}</section>
   );
 
   const SectionTitle = ({ children, icon }: { children: React.ReactNode; icon: React.ReactNode }) => (
@@ -170,7 +170,7 @@ export function BookingForm() {
           </div>
         </SectionWrapper>
 
-        <SectionWrapper>
+        <SectionWrapper id="pakaian">
           <SectionTitle icon={<Gem className="w-10 h-10 text-primary" />}>3. Pilih Pakaian Anda</SectionTitle>
           <FormField
               control={form.control}
@@ -224,7 +224,7 @@ export function BookingForm() {
           </div>
         </SectionWrapper>
 
-        <SectionWrapper>
+        <SectionWrapper id="penata-rias">
           <SectionTitle icon={<Scissors className="w-10 h-10 text-primary" />}>4. Pilih Penata Rias</SectionTitle>
            <FormField
               control={form.control}
