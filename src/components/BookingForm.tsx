@@ -182,7 +182,7 @@ export function BookingForm() {
               )}
           />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {attireData.map((attire: Attire) => {
+            {attireData.filter(attire => attire.type === 'Tradisional').map((attire: Attire) => {
               const image = getImage(attire.imageId);
               const isSelected = selectedAttire.includes(attire.id);
               return (
