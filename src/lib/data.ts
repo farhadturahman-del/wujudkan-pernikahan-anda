@@ -37,6 +37,27 @@ export const attireData: Attire[] = [
     imageId: 'attire-5'
   },
   {
+    id: 'attire-7',
+    name: 'Pakaian Adat Minang',
+    type: 'Tradisional',
+    price: 28000000,
+    imageId: 'attire-7'
+  },
+  {
+    id: 'attire-8',
+    name: 'Pakaian Adat Sunda',
+    type: 'Tradisional',
+    price: 26500000,
+    imageId: 'attire-8'
+  },
+  {
+    id: 'attire-9',
+    name: 'Pakaian Adat Bali',
+    type: 'Tradisional',
+    price: 29000000,
+    imageId: 'attire-9'
+  },
+  {
     id: 'attire-6',
     name: 'Tuksedo Gagah Mempelai Pria',
     type: 'Mempelai Pria',

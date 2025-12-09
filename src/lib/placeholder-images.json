@@ -37,6 +37,24 @@
       "imageHint": "groom tuxedo"
     },
     {
+      "id": "attire-7",
+      "description": "Pakaian adat Minang, Sumatera Barat.",
+      "imageUrl": "https://images.unsplash.com/photo-1680696269967-45e4ae16374d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaW5hbmclMjBjbG90aGVzfGVufDB8fHx8MTc2NTI2NzMyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minang clothes"
+    },
+    {
+      "id": "attire-8",
+      "description": "Pakaian adat Sunda, Jawa Barat.",
+      "imageUrl": "https://images.unsplash.com/photo-1632773003373-6645a802c154?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdW5kYSUyMGNsb3RoZXN8ZW58MHx8fHwxNzY1MjY3MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunda clothes"
+    },
+    {
+      "id": "attire-9",
+      "description": "Pakaian adat Bali.",
+      "imageUrl": "https://images.unsplash.com/photo-1756450409014-a56b52b230df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFsaSUyMGNsb3RoZXN8ZW58MHx8fHwxNzY1MjY3MzI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bali clothes"
+    },
+    {
       "id": "stylist-1",
       "description": "Potret penata rias Andini.",
       "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTIzMzE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
