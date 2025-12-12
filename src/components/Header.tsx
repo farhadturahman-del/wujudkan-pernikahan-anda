@@ -13,6 +13,7 @@ export function Header() {
           </h1>
         </Link>
         <nav className="hidden md:flex gap-4 items-center">
+          <Link href="/" className="text-lg font-medium text-gray-600 hover:text-primary transition-colors">Home</Link>
           <Link href="/#inspirasi" className="text-lg font-medium text-gray-600 hover:text-primary transition-colors">Inspirasi</Link>
           <Link href="/#testimoni" className="text-lg font-medium text-gray-600 hover:text-primary transition-colors">Testimoni</Link>
           <Link href="/admin/bookings" className="text-lg font-medium text-gray-600 hover:text-primary transition-colors">Pemesanan</Link>
